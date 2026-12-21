@@ -2672,3 +2672,28 @@ h1, h2, .hero-headline, .case-detail-title, .case-block-title {
 }
 
 .references-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.reference-quote {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin: 0;
+}
+.reference-quote .reference-photo { flex-shrink: 0; margin: 0; }
+.reference-quote blockquote {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    color: var(--text);
+    margin: 0 0 12px;
+}
+.reference-quote figcaption { font-size: 0.9rem; color: var(--text-muted); }
+.reference-quote-link { color: var(--primary); text-decoration: none; font-weight: 600; }
+@media (max-width: 768px) {
+    .reference-quote { flex-direction: column; text-align: center; padding: 24px; }
+}
