@@ -2670,3 +2670,5 @@ h1, h2, .hero-headline, .case-detail-title, .case-block-title {
     .hero-stats { gap: 20px; justify-content: center; }
     .hero-stat { align-items: center; text-align: center; max-width: none; flex-basis: 100%; }
 }
+
+.references-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
